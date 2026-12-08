@@ -1,5 +1,5 @@
 
-# EcoSort AI — Skills
+# EcoSort — Skills
 
 ## Project Overview
 EcoSort AI is an AI-powered recycling assistant that analyzes uploaded images and provides disposal guidance for clearly visible waste items.

@@ -1,5 +1,5 @@
 
-# ♻️ EcoSort AI — Smart Recycling Assistant
+# ♻️ EcoSort — Smart Recycling Assistant
 
 EcoSort AI is an AI-powered recycling assistant that analyzes uploaded images and helps users understand how to sort and dispose of clearly visible waste items.
 

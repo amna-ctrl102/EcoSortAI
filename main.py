@@ -33,7 +33,7 @@ try:
         ]
     )
 
-    print("\nEcoSort AI Recycling Guide:\n")
+    print("\nEcoSort Recycling Guide:\n")
     print(response.text)
 
 except Exception as e:

@@ -20,7 +20,7 @@ MODEL_NAME = "gemma-4-26b-a4b-it"
 
 # ---------- Page Configuration ----------
 st.set_page_config(
-    page_title="EcoSort AI | Smart Recycling",
+    page_title="EcoSort | Smart Recycling",
     page_icon="♻️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -120,7 +120,7 @@ st.markdown(
 
 # ---------- Sidebar ----------
 with st.sidebar:
-    st.markdown("## ♻️ EcoSort AI")
+    st.markdown("## ♻️ EcoSort")
     st.caption("Smart waste. Smarter planet.")
 
     st.divider()
@@ -150,7 +150,7 @@ with st.sidebar:
 st.markdown(
     """
     <div class="hero">
-        <h1>♻️ EcoSort AI</h1>
+        <h1>♻️ EcoSort</h1>
         <p>
             Identify waste, recycle responsibly,
             and turn waste into something useful.
@@ -279,7 +279,7 @@ if uploaded_file is not None:
 
                 # ---------- AI Prompt ----------
                 prompt = """
-You are EcoSort AI, an assistant that identifies visible waste,
+You are EcoSort, an assistant that identifies visible waste,
 provides responsible recycling guidance, and suggests safe creative
 reuse projects.
 
@@ -619,7 +619,7 @@ st.divider()
 st.markdown(
     """
     <div style="text-align:center; padding:1rem; color:#64748b;">
-        <strong style="color:#166534;">EcoSort AI ♻️</strong>
+        <strong style="color:#166534;">EcoSort ♻️</strong>
         <br>
         Identify. Reuse. Recycle. Build a greener future.
     </div>
